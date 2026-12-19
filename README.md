@@ -12,6 +12,14 @@ Virtual Control: Intermediate control laws are designed for each state, leading 
 Lyapunov Function: A mathematical function that helps ensure system stability. Backstepping uses this function to guide the control design process.
 Recursive Design: The control input is designed by recursively stabilizing each state in the system.
 
+Please check the package download statistics:
+
+[![Downloads](https://static.pepy.tech/badge/baclns)](https://pepy.tech/project/baclns)
+
+[![Downloads](https://static.pepy.tech/badge/baclns/month)](https://pepy.tech/project/baclns)
+
+[![Downloads](https://static.pepy.tech/badge/baclns/week)](https://pepy.tech/project/baclns)
+
 Worked examples can be found in [this paper]( https://doi.org/10.1016/B978-0-12-817582-8.00008-8)
 
 
